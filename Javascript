@@ -1,0 +1,17 @@
+self.addEventListener("install",e=>{
+
+e.waitUntil(
+
+caches.open("wallet-cache")
+
+.then(c=>c.addAll([
+
+"/",
+"/index.html",
+"/css/style.css"
+
+]))
+
+)
+
+})

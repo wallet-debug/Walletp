@@ -1,0 +1,8 @@
+{
+"name":"Wallet",
+"short_name":"Wallet",
+"display":"standalone",
+"start_url":"/",
+"theme_color":"#6a11cb",
+"background_color":"#ffffff"
+}

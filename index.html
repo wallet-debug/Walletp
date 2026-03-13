@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Wallet</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/app.js" defer></script>
+<script src="js/currency.js" defer></script>
+<script src="js/language.js" defer></script>
+
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+<div class="menu">☰</div>
+
+<div class="icons">
+🔔 🏦
+</div>
+
+</header>
+
+<div class="card">
+
+<div class="card-header">
+
+<div class="avatar">🏦</div>
+
+<h2>Hi, Raya</h2>
+
+<span class="online">● Online now</span>
+
+</div>
+
+<p class="balance-label" data-lang="balance">
+Available Balance
+</p>
+
+<h1 id="balance">$0 USD</h1>
+
+<button class="eye" onclick="toggleBalance()">👁</button>
+
+<div class="card-actions">
+
+<button onclick="location.href='transactions.html'">
+Transactions
+</button>
+
+<button>
+Withdraw
+</button>
+
+</div>
+
+<div class="active-status">
+● Active
+</div>
+
+</div>
+
+<section class="actions">
+
+<h3>
+What would you like to do today?
+</h3>
+
+<p class="sub">
+Choose from our popular actions below
+</p>
+
+<div class="action-grid">
+
+<div onclick="location.href='account.html'" class="box">
+🏦
+<p>Account Info</p>
+</div>
+
+<div class="box activate">
+⚡
+<p>Activate</p>
+</div>
+
+</div>
+
+</section>
+
+<nav class="bottom-nav">
+
+<button>Home</button>
+<button>Link Bank</button>
+<button onclick="location.href='transactions.html'">Transactions</button>
+<button>Cards</button>
+<button>Profile</button>
+
+</nav>
+
+</body>
+</html>

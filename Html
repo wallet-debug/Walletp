@@ -1,0 +1,21 @@
+<h2>Account Info</h2>
+
+<input value="bc1qnz768mlq6zltvx4qdkhg9qp06rdcx73s27u0aj" id="wallet">
+
+<button onclick="copyWallet()">Copy Wallet</button>
+
+<script>
+
+function copyWallet(){
+
+let w=document.getElementById("wallet")
+
+w.select()
+
+document.execCommand("copy")
+
+alert("Copied")
+
+}
+
+</script>
